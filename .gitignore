@@ -1,0 +1,9 @@
+/target/
+/geoip-extract
+.DS_Store
+/*.dat
+/*.lst
+
+/*.list
+
+/_work/

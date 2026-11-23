@@ -1,0 +1,17 @@
+[package]
+name = "geoip-extract"
+version = "0.1.0"
+edition = "2024"
+description = "Export country CIDRs from V2Ray/Xray geoip.dat files"
+license = "MIT"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+indicatif = "0.18"
+prost = "0.14"
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls"] }
+tempfile = "3"
+tokio = { version = "1", features = ["net", "rt", "time"] }
+
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
